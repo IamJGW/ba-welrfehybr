@@ -1,5 +1,6 @@
 // Keyboard handling. While a conversation or menu is open, keys go there
-// and never reach the world, so one press can't do two things.
+// and never reach the world, so one press can't do two things. The on-screen
+// buttons for touch screens (touch.js) press the same keys through here.
 
 const NAMES = {
   ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right',
@@ -19,14 +20,18 @@ const typing = e => {
 };
 const nameOf = e => NAMES[e.key.length === 1 ? e.key.toLowerCase() : e.key];
 
+function down(key, repeat) {
+  if (router && router(key, repeat)) return;
+  if (!repeat) pressed.add(key);
+  held.add(key);
+}
+
 window.addEventListener('keydown', e => {
   if (typing(e) || e.metaKey || e.ctrlKey || e.altKey) return;
   const key = nameOf(e);
   if (!key) return;
   e.preventDefault();
-  if (router && router(key, e.repeat)) return;
-  if (!e.repeat) pressed.add(key);
-  held.add(key);
+  down(key, e.repeat);
 });
 window.addEventListener('keyup', e => {
   const key = nameOf(e);
@@ -38,6 +43,9 @@ export const input = {
   // fn(key, isRepeat) returns true when it has used the key.
   route(fn) { router = fn; },
   held: key => held.has(key),
+  // A key pressed or let go by an on-screen button.
+  press(key) { down(key, false); },
+  release(key) { held.delete(key); },
   // True once for each fresh press.
   took(key) { return pressed.delete(key); },
   clear() { held.clear(); pressed.clear(); },

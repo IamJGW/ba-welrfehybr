@@ -1,6 +1,6 @@
 scene,speaker,kind,text,ref
 arrive,,narrate,"The device hums. A dry wilderness of rock and brush, with a great mountain rising at the edge of the sky. A shepherd stands with his flock in the heat.",
-arrive,,narrate,"Forty years have passed since the baby was found in the river. Moses grew up in the palace, ran away to Midian, married, and has lived as a shepherd ever since.",
+arrive,,narrate,"Eighty years have passed since the baby was found in the river. Moses grew up in the palace, ran away to Midian, married, and has lived as a shepherd ever since.",
 moses_idle,Moses,say,"A shepherd's life is a quiet one. I had a different one once, in Egypt.",
 shepherd,Moses,say,{name}? Welcome. It is not often that I have company out here. I am Moses.,
 shepherd,,quote,"Meanwhile, Moses was shepherding the flock of his father-in-law Jethro, the priest of Midian. He led the flock to the far side of the wilderness and came to Horeb, the mountain of God.",Exodus 3:1

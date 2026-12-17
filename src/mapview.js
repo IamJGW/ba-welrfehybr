@@ -33,7 +33,8 @@ export function mapView({ state, arcs, look, onPlay, tester = false }) {
   const layer = el('div', { class: 'map-layer' });
   const info = el('div', { class: 'map-info' });
   const head = el('div', { class: 'map-head' });
-  const hint = el('div', { class: 'map-hint', text: 'Drag to look around · ← → to choose · Space to open' });
+  const touch = document.documentElement.classList.contains('touch');
+  const hint = el('div', { class: 'map-hint', text: touch ? 'Drag to look around · Tap a pin to choose' : 'Drag to look around · ← → to choose · Space to open' });
   view.append(layer, head, info, hint);
 
   let items = [], cam = { x: 0, y: 0 }, size = { w: 0, h: 0 }, scale = 1, mapKey = 'world';

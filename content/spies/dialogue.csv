@@ -4,7 +4,7 @@ arrive,,narrate,"The device hums. A dry, rocky camp on the southern edge of the 
 arrive,,quote,"So at the command of the LORD, Moses sent them out from the Wilderness of Paran. All the men were leaders of the Israelites,",Numbers 13:3
 moses_idle,Moses,say,This is it. This is the land that God promised Abraham.,
 joshua_idle,Joshua,say,I have waited for this day for forty years!,
-caleb_idle,Caleb,say,"Eighty years old, and I have never been so excited.",
+caleb_idle,Caleb,say,"Forty years old, and I have never been so excited.",
 send,,quote,"And the LORD said to Moses, “Send out for yourself men to spy out the land of Canaan, which I am giving to the Israelites. From each of their fathers’ tribes send one man who is a leader among them.”",Numbers 13:1-2
 look_for,,quote,"When Moses sent them to spy out the land of Canaan, he told them, “Go up through the Negev and into the hill country. See what the land is like and whether its people are strong or weak, few or many. Is the land where they live good or bad? Are the cities where they dwell open camps or fortifications?",Numbers 13:17-19
 look_for,,quote,Is the soil fertile or unproductive? Are there trees in it or not? Be courageous and bring back some of the fruit of the land.” (It was the season for the first ripe grapes.),Numbers 13:20

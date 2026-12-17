@@ -39,7 +39,7 @@ farewell,Joshua,say,"The river is behind us now, {name}. Ahead is Jericho. But t
 farewell,,narrate,Your device hums. Time to go.,
 disc_priest,Priest,say,"We carried the ark right into the river, {name}, before the water parted. My feet were wet. My knees were shaking. But we trusted the LORD, and He did what He said.",
 disc_priest,,quote,"When the feet of the priests who carry the ark of the LORD … touch down in the waters of the Jordan, its flowing waters will be cut off and will stand up in a heap.",Joshua 3:13
-disc_officer,Officer,say,"Two thousand cubits, about three-quarters of a mile. That is how far back everyone must stay. The ark is holy, and the way is new.",
+disc_officer,Officer,say,"Two thousand cubits, about half a mile. That is how far back everyone must stay. The ark is holy, and the way is new.",
 disc_officer,,quote,But keep a distance of about two thousand cubits between yourselves and the ark.,Joshua 3:4
 disc_elder,Old man,say,"I was a little boy when I saw the Red Sea open, {name}. I thought I would never see anything like it again. Now here we are, forty years later, and God has done it again.",
 disc_elder,,quote,"… just as He did to the Red Sea, which He dried up before us until we had crossed over.",Joshua 4:23

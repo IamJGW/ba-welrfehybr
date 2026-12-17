@@ -43,6 +43,7 @@ function round(def, env) {
     const up = () => { pointer.held = false; };
     canvas.addEventListener('pointerdown', down);
     window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
     const controls = {
       held: key => input.held(key) || (key === 'act' && pointer.held),
       took(key) {
@@ -62,6 +63,7 @@ function round(def, env) {
       done = true;
       cancelAnimationFrame(frameId);
       window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', up);
       canvas.remove();
       ui.hud(false);
       window.__mini = null;
@@ -86,7 +88,7 @@ function round(def, env) {
     };
 
     input.clear();
-    ui.hud(true, { leave: () => finish(null) });
+    ui.hud(true, { leave: () => finish(null), game: def.id });
     window.__mini = { game, step, finish };   // lets the robot play-tester drive the game
     frameId = requestAnimationFrame(frame);
   });

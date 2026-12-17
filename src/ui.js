@@ -4,6 +4,7 @@
 import { OPTIONS, AVATARS, withAvatar, drawCharacter, CW, CH } from './art.js';
 import { dress } from './rewards.js';
 import { mapView } from './mapview.js';
+import { createTouchControls } from './touch.js';
 
 function h(tag, props = {}, ...kids) {
   const el = document.createElement(tag);
@@ -46,6 +47,14 @@ export function createUI(root, voice) {
     h('div', { class: 'loading-trail' }, h('span', { text: '🐑' }), h('span', { text: '🐪' }), h('span', { text: '🐑' }), h('span', { text: '🕊️' })),
     loadingMsg);
   root.replaceChildren(skyEl, hudEl, darkEl, dialogueEl, toastsEl, journalEl, screenEl, loadingEl);
+
+  // On-screen buttons for touch screens. They show only while nothing is open over the game.
+  const touch = createTouchControls();
+  hudEl.append(touch.el);
+  const covers = [dialogueEl, journalEl, screenEl, loadingEl];
+  const watcher = new MutationObserver(() => touch.show(!hudEl.hidden && covers.every(el => el.hidden)));
+  for (const el of [hudEl, ...covers]) watcher.observe(el, { attributes: true, attributeFilter: ['hidden'] });
+  window.__touch = touch;   // for the robot play-tester
 
   // ----------------------------------------------------------- read aloud
 
@@ -443,7 +452,8 @@ export function createUI(root, voice) {
     announce: (text, interrupt = false) => voice.speak(text, { interrupt }),
     setJournal(source) { journalSource = source; },
     // Stories show the journal button; mini-games show a "Leave" button instead.
-    hud(on, { leave = null, label = 'Leave' } = {}) {
+    hud(on, { leave = null, label = 'Leave', game = null } = {}) {
+      touch.use(game);
       hudEl.hidden = !on;
       onLeave = leave;
       leaveBtn.replaceChildren(`${label} `, h('kbd', { text: 'Esc' }));

@@ -3,7 +3,7 @@ parent_note,,note,"This story ends with God telling the people that, because the
 arrive,,narrate,"The device hums. A dry, rocky camp on the southern edge of the land that God promised. After all that has happened, the Israelites are finally close to Canaan. They can almost smell it.",
 arrive,,quote,"So at the command of the LORD, Moses sent them out from the Wilderness of Paran. All the men were leaders of the Israelites,",Numbers 13:3
 moses_idle,Moses,say,This is it. This is the land that God promised Abraham.,
-joshua_idle,Joshua,say,I have waited for this day for forty years!,
+joshua_idle,Joshua,say,I have waited so long for this day!,
 caleb_idle,Caleb,say,"Forty years old, and I have never been so excited.",
 send,,quote,"And the LORD said to Moses, “Send out for yourself men to spy out the land of Canaan, which I am giving to the Israelites. From each of their fathers’ tribes send one man who is a leader among them.”",Numbers 13:1-2
 look_for,,quote,"When Moses sent them to spy out the land of Canaan, he told them, “Go up through the Negev and into the hill country. See what the land is like and whether its people are strong or weak, few or many. Is the land where they live good or bad? Are the cities where they dwell open camps or fortifications?",Numbers 13:17-19
@@ -46,7 +46,7 @@ disc_elder,Elder,say,"Twelve tribes, twelve spies, one from each tribe. Caleb is
 disc_elder,,quote,From each of their fathers’ tribes send one man who is a leader among them.,Numbers 13:2
 disc_mother,Mother,say,"They say there are giants, {name}. What will happen to my children?",
 disc_mother,,quote,Our wives and children will become plunder.,Numbers 14:3
-disc_farmer,Farmer,say,"Foreigners looking at my fields? You want to buy some wine? It is the best in the world, and I would trade you a whole barrel for a loaf of bread.",
+disc_farmer,Farmer,say,"Foreigners looking at my fields? You want to buy some grapes? They are the best in the world, and the first ones are ripe now.",
 disc_farmer,,quote,Is the soil fertile or unproductive? Are there trees in it or not?,Numbers 13:20
 disc_anak,Very tall man,say,"You do not look like you are from around here. Do not stare. It is rude, and I am used to it.",
 disc_anak,,quote,We even saw the descendants of Anak there.,Numbers 13:28

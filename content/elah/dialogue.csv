@@ -16,7 +16,7 @@ david_asks,David,quote,"What have I done now? | Was it not just a question?",1 S
 david_asks,,quote,"Now David’s words were overheard and reported to Saul, who sent for him.",1 Samuel 17:31
 david_asks,,think,"The soldiers measured Goliath against themselves. David measured Goliath against God.",
 saul_idle,,narrate,"King Saul stares toward the valley. He does not seem to notice you.",
-saul_after,,narrate,"King Saul watches David go. He says nothing.",
+saul_after,,narrate,"King Saul watches David go, and asks whose son he is.",
 saul,David,quote,"Let no man’s heart fail on account of this Philistine. Your servant will go and fight him!",1 Samuel 17:32
 saul,King Saul,quote,"You are just a boy, and he has been a warrior from his youth.",1 Samuel 17:33
 saul,David,quote,"The LORD, who delivered me from the claws of the lion and the bear, will deliver me from the hand of this Philistine.",1 Samuel 17:37

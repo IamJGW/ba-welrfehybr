@@ -54,11 +54,11 @@ who_are_these,Jacob,quote,"No, please! If I have found favor in your sight, then
 esau_idle,Esau,say,"Where is my brother?",
 esau_after,Esau,say,"My brother! After all these years.",
 men_wait,Esau's man,say,"Esau told us to wait here.",
-farewell,Jacob,say,"Last night God gave me a new name, and this morning He gave me back my brother. Everything He promised me at Bethel, He has done, {name}.",
+farewell,Jacob,say,"Last night God gave me a new name, and this morning He gave me back my brother. At Bethel He promised to be with me and bring me back, and He has, {name}.",
 farewell,,narrate,"Esau goes home to Seir. Jacob, now called Israel, travels on into Canaan with all his family. Your device hums. Time to go.",
 disc_camp,Messenger,say,"On the road here, Jacob says, angels came to meet him!",
 disc_camp,,quote,"Jacob also went on his way, and the angels of God met him. When Jacob saw them, he said, “This is the camp of God.” So he named that place Mahanaim.",Genesis 32:1-2
-disc_count,Herdsman,say,"Two hundred female goats, twenty males, two hundred ewes, twenty rams, thirty camels, fifty cattle, thirty donkeys... five hundred and fifty animals, not counting the baby camels! All of it earned in twenty hard years with Laban.",
+disc_count,Herdsman,say,"Two hundred female goats, twenty males, two hundred ewes, twenty rams, thirty camels, fifty cattle, thirty donkeys... five hundred and fifty animals, not counting the baby camels! And all of it after twenty hard years with Laban.",
 disc_count,Jacob,quote,"Thus for twenty years I have served in your household—fourteen years for your two daughters and six years for your flocks—and you have changed my wages ten times!",Genesis 31:41
 disc_judah,Leah,say,"This is my fourth son, Judah. When he was born, I said: this time I will praise the LORD.",
 disc_judah,,quote,"And once more she conceived and gave birth to a son and said, “This time I will praise the LORD.” So she named him Judah. …",Genesis 29:35

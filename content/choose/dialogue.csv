@@ -11,7 +11,7 @@ remember_start,,quote,"And Joshua said to all the people, “This is what the LO
 stone_idle,,narrate,The stones remind the people of their story. Joshua has not yet asked you to look at them.,
 stone_tap,,narrate,You run your hand over the stone.,
 recall_abraham,,quote,"But I took your father Abraham from beyond the Euphrates and led him through all the land of Canaan, and I multiplied his descendants. I gave him Isaac,",Joshua 24:3
-recall_abraham,,note,"You remember Abraham, who left Haran with nothing but God's word.",
+recall_abraham,,note,"You remember Abraham, who left Haran because God told him to go.",
 recall_jacob,,quote,"… and to Isaac I gave Jacob and Esau. I gave Esau Mount Seir to possess, but Jacob and his sons went down to Egypt.",Joshua 24:4
 recall_jacob,,note,"You remember Jacob at Bethel, and his twelve sons, and Joseph.",
 recall_moses,,quote,"Then I sent Moses and Aaron, and I afflicted the Egyptians by what I did there, and afterward I brought you out.",Joshua 24:5

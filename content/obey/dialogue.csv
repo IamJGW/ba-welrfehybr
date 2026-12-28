@@ -1,13 +1,13 @@
 scene,speaker,kind,text,ref
 parent_note,,note,"This story contains one of the Bible's hardest commands. God tells Saul to destroy the Amalekites completely, including women, children and infants (1 Samuel 15:3), and the Bible says that Saul did, apart from King Agag and the best of the animals. The game does not show or describe the fighting. It gives God's command in the Bible's own words, says that the Amalekites were devoted to destruction, and then follows the story's real subject: Saul's disobedience.",
 parent_note,,note,The Bible also says that Samuel later put King Agag to death (15:33). The game does not include this.,
-arrive,,narrate,"The device hums. A camp on the edge of the desert, at Gilgal, near the place where the Israelites first entered the land. King Saul is here, with a huge army. Samuel the prophet, who is very old now, has just walked in from Ramah, and he does not look happy.",
+arrive,,narrate,"The device hums. A camp on the edge of the desert. King Saul is here, with his soldiers. Samuel the prophet, who is very old now, has just walked in from Ramah, and he does not look happy.",
 samuel_idle,Samuel,say,"The LORD told me to say this, and I must.",
 saul_idle,Saul,say,The LORD is on our side. I have no doubt.,
 sent_to_anoint,,quote,"Then Samuel said to Saul, “The LORD sent me to anoint you king over His people Israel. Now therefore, listen to the words of the LORD.",1 Samuel 15:1
 amalek,,quote,This is what the LORD of Hosts says: ‘I witnessed what the Amalekites did to the Israelites when they opposed them on their way up from Egypt.,1 Samuel 15:2
 devote,,quote,"Now go and attack the Amalekites and devote to destruction all that belongs to them. Do not spare them, but put to death men and women, children and infants, oxen and sheep, camels and donkeys.’”",1 Samuel 15:3
-devote,,narrate,"You do not understand it, and Samuel does not explain it. The Amalekites attacked the weakest of the Israelites when they came out of Egypt, and they have been enemies ever since. This is the LORD's judgment, and Saul is told to carry it out in full.",
+devote,,narrate,"It is hard to hear. God gives His reason: the Amalekites attacked the weakest of the Israelites when they came out of Egypt, and they have been enemies ever since. This is the LORD's judgment, and Saul is told to carry it out in full.",
 kenites_ask,Saul,say,"{name}, there are people living near the Amalekites who were kind to us in the wilderness. The Kenites. I want them out of the way. Will you go and help them pack up?",
 telaim,,quote,"So Saul summoned the troops and numbered them at Telaim—200,000 foot soldiers and 10,000 men of Judah. Saul came to the city of Amalek and lay in wait in the valley.",1 Samuel 15:4-5
 warn_kenites,,quote,"And he warned the Kenites, “Since you showed kindness to all the Israelites when they came up out of Egypt, go on and get away from the Amalekites. Otherwise I will sweep you away with them.”",1 Samuel 15:6
@@ -34,7 +34,7 @@ regret,The LORD,quote,"I regret that I have made Saul king, for he has turned aw
 distressed,,quote,And Samuel was distressed and cried out to the LORD all that night.,1 Samuel 15:11
 carmel,,quote,"Early in the morning Samuel got up to confront Saul, but he was told, “Saul has gone to Carmel, and behold, he has set up a monument for himself and has turned and gone down to Gilgal.”",1 Samuel 15:12
 monument_look,,narrate,"A tall stone monument, still with fresh chisel marks. Saul put it up for himself.",
-gilgal,,think,"Saul was the king, and he set up a monument for himself. He was not a bad man, but success was going to his head. He was beginning to think of himself first.",
+gilgal,,think,"Saul was the king, and he set up a monument for himself. Success was going to his head. He was beginning to think of himself first.",
 may_bless,,quote,"When Samuel reached him, Saul said to him, “May the LORD bless you. I have carried out the LORD’s instructions.”",1 Samuel 15:13
 bleating,Samuel,quote,Then what is this bleating of sheep and lowing of cattle that I hear?,1 Samuel 15:14
 saul_answers,Saul,quote,"The troops brought them from the Amalekites; they spared the best sheep and cattle to sacrifice to the LORD your God, but the rest we devoted to destruction.",1 Samuel 15:15

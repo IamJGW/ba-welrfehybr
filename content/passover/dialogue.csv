@@ -2,7 +2,7 @@ scene,speaker,kind,text,ref
 parent_note,,note,"This story is about the night the LORD struck down the firstborn sons of Egypt, and passed over the homes of the Israelites. The Bible says this plainly, and the game does too, in the Bible's own words. It does not show any harm. The people in the story are in their house all night, listening to the sounds outside.",
 parent_note,,note,"It is also the story behind the Jewish festival of Passover and, for Christians, one of the pictures of what Jesus did. Many children find it troubling. That is a fine thing to talk about together.",
 arrive,,narrate,"The device hums. A street of small houses in Goshen, in the evening light. Families are busy in their yards, and the air is full of the smell of woodsmoke. Everyone seems to be getting ready for something.",
-arrive,,narrate,"This is the last night of the Israelites' slavery in Egypt, though they do not know it yet.",
+arrive,,narrate,"The Israelites' slavery in Egypt is almost over, though it does not feel that way yet.",
 father_idle,Father,say,This is the most important night of our lives. We must get everything right.,
 instructions,Father,say,"{name}, you are just in time! Moses has told us what God has commanded. I will tell you what it says.",
 instructions,,quote,This month is the beginning of months for you; it shall be the first month of your year.,Exodus 12:2
@@ -44,7 +44,7 @@ why,,quote,"When your children ask you, â€˜What does this service mean to you?â€
 lamb_of_god,,note,"Long after, the apostle Paul wrote about Jesus using the same picture:",
 lamb_of_god,,quote,"For Christ, our Passover lamb, has been sacrificed.",1 Corinthians 5:7
 lamb_of_god,,think,"The lamb died and the family was spared. Christians believe that Jesus is the Lamb who died, so that everyone who trusts Him can be saved. This is why the Passover story matters so much.",
-farewell,Father,say,"We are going, {name}. We do not know where. But we are free.",
+farewell,Father,say,"We are going, {name}. We are going to the land God promised. We are free.",
 farewell,,narrate,Your device hums. Time to go.,
 disc_mother,Mother,say,"There was no time to let the bread rise, so we make it without yeast. Flat, quick bread. We will eat it for seven days every year to remember.",
 disc_mother,,quote,"Since their dough had no leaven, the people baked what they had brought out of Egypt into unleavened loaves.",Exodus 12:39

@@ -44,13 +44,13 @@ too_difficult,,note,"Long after, the angel Gabriel told Mary she would have a so
 too_difficult,,quote,"For no word from God will ever fail.",Luke 1:37
 see_off,,quote,"When the men got up to leave, they looked out over Sodom, and Abraham walked along with them to see them off.",Genesis 18:16
 a_year,,narrate,"The visitors walk on down the road. The device hums, and the days blur: weeks, months, a whole year...",
-year_later,,narrate,"A year later. The oaks are the same, but there is a new sound in the camp: a baby crying.",
+year_later,,narrate,A year later. There is a new sound in the camp: a baby crying.,
 isaac,,quote,"Now the LORD attended to Sarah as He had said, and the LORD did for Sarah what He had promised. So Sarah conceived and bore a son to Abraham in his old age, at the very time God had promised.",Genesis 21:1-2
 isaac,,quote,"And Abraham gave the name Isaac to the son Sarah bore to him.",Genesis 21:3
 isaac,Sarah,quote,"God has made me laugh, and everyone who hears of this will laugh with me.",Genesis 21:6
 isaac,,note,"The name Isaac means ""he laughs.""",
 isaac,,think,"Sarah's laugh of doubt became a laugh of joy. God did exactly what He said, at exactly the time He said.",
-abraham_year,Abraham,say,"A hundred years old, and holding my own son. Nothing is too difficult for the LORD, {name}.",
+abraham_year,Abraham,say,"A hundred years old, and holding the son God promised Sarah and me. Nothing is too difficult for the LORD, {name}.",
 farewell,Abraham,say,"Twenty-five years we waited for this boy. God's promise was slow, but it was never late.",
 farewell,,narrate,"Your device hums. Time to go.",
 disc_newname,Herdsman,say,"Didn't you hear? Our master isn't Abram any more. God gave him a new name!",
@@ -74,9 +74,9 @@ end_bible,,note,"In the heat of the day, three men came to Abraham's tent at Mam
 end_bible,,note,"The LORD said that by this time next year, Sarah would have a son. Sarah, listening, laughed. ""Is anything too difficult for the LORD?"" (18:9-15)",
 end_bible,,note,"Abraham walked with the men to see them off. (18:16)",
 end_bible,,note,"A year later Sarah had a son, Isaac, just as God had promised. ""God has made me laugh,"" she said. (21:1-7)",
-end_imagined,,note,"You, and that you fetched water, flour and milk for the guests. Abraham's servants did that.",
+end_imagined,,note,"You, and that you fetched water, flour and milk for the guests. In the Bible, Abraham served the food himself, Sarah was asked to bake the bread, and a servant prepared the calf.",
 end_imagined,,note,"The herdsman, the servant girl and the cook, and Eliezer being there. The Bible names Eliezer only in Genesis 15.",
 end_imagined,,note,"How the visitors looked. The Bible says ""the LORD appeared to Abraham"" and that he saw three men. Two of them are later called angels (Genesis 19:1).",
 end_left_out,,note,"Genesis 17: God's covenant with Abraham, and the new names Abraham and Sarah.",
 end_left_out,,note,"Genesis 18:16-33: Abraham pleaded with the LORD to spare Sodom for the sake of the righteous. Genesis 19: Sodom was destroyed, and Lot and his daughters were rescued.",
-end_left_out,,note,"Genesis 21:8-21: Sarah sent Hagar and Ishmael away, and God cared for them in the wilderness.",
+end_left_out,,note,"Genesis 21:8-21: Sarah told Abraham to send Hagar and Ishmael away, and he did. God cared for them in the wilderness.",

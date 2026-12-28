@@ -29,14 +29,14 @@ too_soon,,narrate,Not yet! Joshua said no one is to say a word until the long bl
 horn_note,,narrate,"The long blast of the ram's horn! Now! Press Space by Joshua, and shout!",
 shout,,quote,"After the seventh time around, the priests blew the horns, and Joshua commanded the people, “Shout! For the LORD has given you the city!",Joshua 6:16
 collapse,,quote,"So when the rams’ horns sounded, the people shouted. When they heard the blast of the horn, the people gave a great shout, and the wall collapsed. Then all the people charged straight into the city and captured it.",Joshua 6:20
-dust,,narrate,"A great cloud of dust fills the air. When it clears, there is a wide gap where the wall stood. The people go in. You stay outside the camp, with the dust in your eyes and your ears ringing, and you do not look.",
+dust,,narrate,"A great cloud of dust fills the air. When it clears, there is a wide gap where the wall stood. The people go in. You stay outside the city, with the dust in your eyes and your ears ringing, and you do not look.",
 rahab_out,,quote,"Meanwhile, Joshua told the two men who had spied out the land, “Go into the house of the prostitute and bring out the woman and all who are with her, just as you promised her.” So the young spies went in and brought out Rahab, her father and mother and brothers, and all who belonged to her. They brought out her whole family and settled them outside the camp of Israel.",Joshua 6:22-23
 rahab_thanks,Rahab,say,"Thank you, {name}. They kept their word. We are all here. Every one of us. I saw the cord in the window, and I saw the men come for us.",
 spared,,quote,"And Joshua spared Rahab the prostitute, with her father’s household and all who belonged to her, because she hid the men Joshua had sent to spy out Jericho. So she has lived among the Israelites to this day.",Joshua 6:25
 by_faith,,note,"Long after, the letter to the Hebrews said:",
 by_faith,,quote,"By faith the walls of Jericho fell, after the people had marched around them for seven days.",Hebrews 11:30
 fame,,quote,"So the LORD was with Joshua, and his fame spread throughout the land.",Joshua 6:27
-farewell,Joshua,say,"The LORD gave us the city, {name}, not our swords or our strength. We only had to walk, and wait, and shout when He said to.",
+farewell,Joshua,say,"The LORD brought down that wall, {name}, not our strength. We only had to walk, and wait, and shout when He said to.",
 farewell,,narrate,Your device hums. Time to go.,
 disc_father,Rahab's father,say,"I did not know what my daughter was doing, {name}. I thought she was mad. But now we are alive and out of the city, and she was right.",
 disc_father,,quote,They brought out her whole family and settled them outside the camp of Israel.,Joshua 6:23
@@ -57,7 +57,7 @@ door,,note,"Your discoveries are saved. When you come back, the story picks up f
 game_verses,,quote,Shout! For the LORD has given you the city!,Joshua 6:16
 game_verses,,quote,"By faith the walls of Jericho fell, after the people had marched around them for seven days.",Hebrews 11:30
 end_truth,,quote,"By faith the walls of Jericho fell, after the people had marched around them for seven days.",Hebrews 11:30
-end_think,,think,"The Israelites did not break the wall down. They walked, they waited, they trusted and they shouted, and God did the rest. Sometimes our part is to obey, and to let God do what only He can do.",
+end_think,,think,"The Israelites did not break the wall down. They walked, they waited, they trusted and they shouted, and God brought it down. Sometimes our part is to obey, and to let God do what only He can do.",
 end_bible,,note,"A man with a drawn sword said He was the Commander of the LORD's army, and told Joshua to take off his sandals. (5:13-15)",
 end_bible,,note,"God told Joshua to march around Jericho once a day for six days, and seven times on the seventh, with seven priests blowing rams' horns. (6:1-14)",
 end_bible,,note,On the seventh day the people shouted and the wall fell. Rahab and her family were brought out and spared. (6:15-25),

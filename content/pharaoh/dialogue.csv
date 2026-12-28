@@ -67,7 +67,7 @@ game_granary_how,,note,"Arrow keys to run. Space to lift a sack in the field, an
 game_granary_hands,,note,"You are carrying a sack. Take it to the storehouse.",
 game_granary_year,,note,"A new harvest has come in.",
 game_granary_done,,note,"Joseph stored so much grain that no one could keep track of it. When the famine came, there was enough for Egypt and for everyone who came to buy.",
-game_granary_short,,note,"Joseph stored grain in every city, and still there was only just enough. Try again, and store more of every harvest!",
+game_granary_short,,note,"Joseph stored so much grain that he stopped counting it. Try again, and store more of every harvest!",
 door_hint,,note,The glowing door nearby leads back to your time device.,
 door,,note,"Your discoveries are saved. When you come back, the story picks up from this part.",
 game_verses,,quote,"I myself cannot do it, | but God will give Pharaoh a sound answer.",Genesis 41:16
@@ -78,7 +78,7 @@ end_bible,,note,"Pharaoh had two dreams, and no one in Egypt could say what they
 end_bible,,note,"Joseph said God would give an answer: seven good years, then seven years of famine. He told Pharaoh to store up grain. (41:14-36)",
 end_bible,,note,"Pharaoh put Joseph over all of Egypt, and gave him a new name and a wife. (41:37-46)",
 end_bible,,note,"Joseph stored grain for seven years, two sons were born to him, and when the famine came all the nations came to buy grain from him. (41:47-57)",
-end_imagined,,note,"You, and that you helped Joseph get ready and carried the grain. The Bible does not say how Joseph stored it.",
+end_imagined,,note,"You, and that you helped Joseph get ready and carried the grain. The Bible says only that Joseph stored the food in the cities.",
 end_imagined,,note,"The farmer, the overseer, the traveler and the hungry mother, and Asenath's words.",
 end_imagined,,note,That the cows were shown at the river. The Bible tells the dream; it does not show it.,
 end_left_out,,note,"Genesis 41:13: the cupbearer said the baker had been put to death. This was told in the last story, and is not repeated here.",

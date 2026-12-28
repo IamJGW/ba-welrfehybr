@@ -7,7 +7,7 @@ woman_idle,Woman,say,I do not know what to think any more.,
 aaron_idle,Aaron,say,The people are not themselves. I am trying to keep them calm.,
 delayed,,quote,"Now when the people saw that Moses was delayed in coming down from the mountain, they gathered around Aaron and said, “Come, make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!”",Exodus 32:1
 make_gods,Restless man,say,"{name}, it has been forty days. Forty! Moses has gone up into a cloud and has not come down. How do we know if he is even alive? We cannot see God. We need something to follow! Please, tell Aaron we need him.",
-make_gods,,think,"The people had seen the plagues, the sea open, and manna fall every morning. Now, only a few weeks later, they could not wait for Moses to come back.",
+make_gods,,think,"The people had seen the plagues, the sea open, and manna fall every morning. Now, only a few months later, they could not wait for Moses to come back.",
 aaron_says,,quote,"So Aaron told them, “Take off the gold earrings that are on your wives and sons and daughters, and bring them to me.” Then all the people took off their gold earrings and brought them to Aaron.",Exodus 32:2-3
 your_gold,,note,"A woman holds out her hand to you. ""Everyone is giving gold to Aaron, {name}. Do you want to, too?""",
 gave,,narrate,"You hand over your gold. Everyone does. It is how the story goes, and you cannot change what happened. But you notice how easy it was to follow the crowd.",
@@ -41,7 +41,7 @@ disc_joshua,Joshua,say,"I stayed with Moses all those days, {name}. I heard the 
 disc_joshua,,quote,The sound of war is in the camp.,Exodus 32:17
 disc_hur,Hur,say,"Aaron and I were left in charge, {name}. I could not stop them either. I wish that I had been braver.",
 disc_hur,,quote,Wait here for us until we return to you. Aaron and Hur are here with you. Whoever has a dispute can go to them.,Exodus 24:14
-disc_elder,Elder,say,I begged them to wait. They would not. Moses was right to call us a stiff-necked people. I have seen it for myself.,
+disc_elder,Elder,say,I begged them to wait. They would not. The LORD was right to call us a stiff-necked people. I have seen it for myself.,
 disc_elder,,quote,"I have seen this people, and they are indeed a stiff-necked people.",Exodus 32:9
 disc_child,Child,say,"Everyone is dancing, {name}! There is food and music. But Mother does not look happy.",
 disc_child,,quote,And the people sat down to eat and drink and got up to indulge in revelry.,Exodus 32:6

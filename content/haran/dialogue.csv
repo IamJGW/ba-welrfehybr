@@ -32,7 +32,7 @@ altar_moreh,,quote,"… So Abram built an altar there to the LORD, who had appea
 move_on,Abram,say,"We will camp in the hills between Bethel and Ai. Go on ahead and drive in the tent pegs for me, {name}.",
 peg_hammer,,narrate,"Thunk, thunk! The peg goes deep into the hard ground.",
 called_on,,quote,"From there Abram moved on to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. There he built an altar to the LORD, and he called on the name of the LORD.",Genesis 12:8
-called_on,,think,"Everywhere Abram stopped, he built an altar. In the new land, worship came first.",
+called_on,,think,"At Shechem, and again near Bethel, Abram built an altar. In the new land, worship came first.",
 farewell,Abram,say,"Tomorrow we go on, south toward the Negev. I still do not know every step, {name}. But I know who is leading.",
 farewell,,quote,"And Abram journeyed on toward the Negev.",Genesis 12:9
 farewell,,narrate,"Your device hums. Time to go.",

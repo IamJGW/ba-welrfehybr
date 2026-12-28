@@ -43,7 +43,7 @@ disc_mother,Mother,say,"My baby is asleep and has no idea. I am glad. When we cr
 disc_mother,,quote,"Then Miriam the prophetess, Aaron’s sister, took a tambourine in her hand, and all the women followed her with tambourines and dancing.",Exodus 15:20
 disc_boy,Boy,say,"I can see the bottom of the sea, {name}. It is dry! And the water is standing up like walls!",
 disc_boy,,quote,"… and the Israelites went through the sea on dry ground, with walls of water on their right and on their left.",Exodus 14:22
-disc_bones,Old man,say,"Moses is carrying Joseph's bones. Joseph made our fathers promise. Four hundred years later, we are keeping it.",
+disc_bones,Old man,say,"Moses is carrying Joseph's bones. Joseph made our fathers promise. All these years later, we are keeping it.",
 disc_bones,,quote,"Moses took the bones of Joseph with him because Joseph had made the sons of Israel swear a solemn oath when he said, “God will surely attend to you, and then you must carry my bones with you from this place.”",Exodus 13:19
 game_tambourine_intro,,quote,"Then Miriam the prophetess, Aaron’s sister, took a tambourine in her hand, and all the women followed her with tambourines and dancing.",Exodus 15:20
 game_tambourine_intro,,note,"Press Space on every beat, just as it reaches the line. Keep up with Miriam's song!",

@@ -13,7 +13,7 @@ robe,,quote,"Now Israel loved Joseph more than his other sons, because Joseph ha
 robe,Jacob,say,Put it on. Let the whole camp see how I feel about you.,
 robe,,narrate,"Joseph pulls on the robe. It is red and blue and gold, the finest thing in the camp. Not one of his brothers has anything like it.",
 robe,,think,"Jacob loved all his sons. But when a father shows that he loves one more than the others, it hurts the family. Jacob had grown up in a family like that himself.",
-robe_after,Jacob,say,"You are a good boy, {name}, and I am glad you are here today. Go and see how the harvest is going.",
+robe_after,Jacob,say,"You are good company, {name}, and I am glad you are here today. Go and see how the harvest is going.",
 jacob_robe,Jacob,say,Go and see how the harvest is going. Joseph's brothers will be glad of another pair of hands.,
 jacob_idle,Jacob,say,Joseph is out with the flock. Come back when he returns.,
 field,,quote,"When Joseph’s brothers saw that their father loved him more than any of them, they hated him and could not speak a kind word to him.",Genesis 37:4
@@ -34,7 +34,7 @@ rebuke,,think,"Jacob scolded Joseph out loud, but he did not forget the dream. S
 jacob_night,Jacob,say,"Sleep well, {name}. Tomorrow is another day.",
 judah_idle,Judah,say,Is that your little brother's coat? It is too fine for a field.,
 simeon_idle,Simeon,say,Do not look at me. Bind the sheaves.,
-farewell,Jacob,say,"I have thought about that dream all night, {name}. Eleven stars, the sun and the moon. I do not know what it means. But I will not forget it.",
+farewell,Jacob,say,"I have thought about that dream all night, {name}. Eleven stars, the sun and the moon. Will we really bow down to him? I do not know. But I will not forget it.",
 farewell,,narrate,Your device hums. Time to go.,
 disc_reuben,Reuben,say,"I am the oldest of the brothers, {name}. When things go wrong I am the one who has to fix them. Joseph is not easy to love, but he is still my brother.",
 disc_reuben,,quote,"The sons of Leah were Reuben the firstborn of Jacob, Simeon, Levi, Judah, Issachar, and Zebulun.",Genesis 35:23
@@ -43,7 +43,7 @@ disc_benjamin,,quote,And with her last breath—for she was dying—she named hi
 disc_benjamin,,think,"Joseph and Benjamin had the same mother, Rachel. Joseph is old enough to remember her. Benjamin never knew her.",
 disc_bilhah,Bilhah,say,My sons Dan and Naphtali work in the fields with their brothers. Joseph was sent to watch the flock with them. He did not need to carry stories back to Jacob.,
 disc_bilhah,,quote,The sons of Rachel’s maidservant Bilhah were Dan and Naphtali.,Genesis 35:25
-disc_israel,Old servant,say,"Our master's other name is Israel. I saw how it happened, long ago, on the road home. He wrestled with a man all night, and he would not let go.",
+disc_israel,Old servant,say,"Our master's other name is Israel. It happened long ago, on the road home. He was all alone, and he wrestled with a man until daybreak, and he would not let go.",
 disc_israel,,quote,"Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed.",Genesis 32:28
 door_hint,,note,The glowing door nearby leads back to your time device.,
 door,,note,"Your discoveries are saved. When you come back, the story picks up from this part.",

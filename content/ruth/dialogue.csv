@@ -1,6 +1,6 @@
 scene,speaker,kind,text,ref
 arrive,,narrate,"The device hums. A dry, dusty town in the hills of Moab, east of the Salt Sea. A woman in plain gray stands in the doorway of a mud house, looking out at the road that leads west, toward her homeland.",
-arrive,,narrate,"This is the time of the judges, when Israel had no king and many people did what seemed right to them. It is also a time of famine, and of quiet, ordinary grief.",
+arrive,,narrate,"This is the time of the judges, when Israel had no king and many people did what seemed right to them. A famine in Judah brought this family here, and now their house is full of quiet, ordinary grief.",
 naomi_idle,Naomi,say,I have buried my husband and both my sons in this country. I am ready to go home.,
 ruth_idle,Ruth,say,I will go wherever Naomi goes.,
 orpah_idle,Orpah,say,I love her. I do. But I cannot leave my family.,
@@ -65,7 +65,7 @@ disc_woman2,Woman,say,Mara. Bitter. Poor woman. I do not know what to say to her
 disc_woman2,,quote,"Call me Mara, because the Almighty has dealt quite bitterly with me.",Ruth 1:20
 disc_moab,Moabite neighbor,say,"You are watching Naomi leave? She was a good neighbor. Her daughter-in-law Ruth is a Moabite like me, and she is going to a foreign people.",
 disc_moab,,quote,"… who took Moabite women as their wives, one named Orpah and the other named Ruth.",Ruth 1:4
-disc_child,Child,say,It has not rained in a long time. There is nothing to eat. Mother says Judah is better. Do you think it is?,
+disc_child,Child,say,Naomi came here because there was no food in Judah. Now people say there is food there again. Is that why she is going home?,
 disc_child,,quote,"In the days when the judges ruled, there was a famine in the land.",Ruth 1:1
 game_glean_intro,,quote,"So Ruth gathered grain in the field until evening. And when she beat out what she had gleaned, it was about an ephah of barley.",Ruth 2:17
 game_glean_intro,,note,"Walk behind the harvesters, and press Space to gather the ears they leave behind. Watch for the golden stalks that Boaz's young men leave for you on purpose.",

@@ -11,7 +11,7 @@ strays_done,David,say,"All here! Listen. Something is happening in town, but I c
 bump_ford,,narrate,"The sheep come first. David is counting on you.",
 gate,Elder,quote,"Do you come in peace?",1 Samuel 16:4
 gate,Samuel,quote,"In peace, | I have come to sacrifice to the LORD. Consecrate yourselves and come with me to the sacrifice.",1 Samuel 16:5
-gate,,think,"Samuel was God's prophet, and God had sent him to choose Israel's next king while King Saul was still on the throne. No wonder the elders were nervous.",
+gate,,think,"Samuel was God's prophet, and God had sent him to anoint Israel's next king while King Saul was still on the throne. No wonder the elders were nervous.",
 elder_idle,Elder,say,"A prophet does not visit a small town for nothing.",
 samuel_idle,,narrate,"Samuel stands by the altar, waiting.",
 jesse_ask,Jesse,say,"The prophet has invited my family to the sacrifice! {name}, would you call my sons? Seven of them are around the town.",
@@ -58,7 +58,7 @@ disc_eight,Jesse,say,"Seven sons here. And the youngest is out with the sheep.",
 disc_eight,,quote,"Now David was the son of a man named Jesse, an Ephrathite from Bethlehem of Judah who had eight sons.",1 Samuel 17:12
 disc_taller,Neighbor,say,"A king should look like a king. Have you ever seen King Saul?",
 disc_taller,,quote,"… a head taller than any of the people.",1 Samuel 9:2
-disc_well,,note,"Years from now, far from home, David will remember this well:",
+disc_well,,note,"Years from now, hiding in a stronghold, David will remember this well:",
 disc_well,David,quote,"Oh, that someone would get me a drink of water from the well near the gate of Bethlehem!",2 Samuel 23:15
 disc_ruth,,note,"Long ago, a woman named Ruth gathered grain in these fields. Her baby grew up to be Jesse's father.",
 disc_ruth,,quote,"… they named him Obed. He became the father of Jesse, the father of David.",Ruth 4:17

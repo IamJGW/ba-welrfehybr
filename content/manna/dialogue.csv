@@ -49,7 +49,7 @@ jar_look,,narrate,"A plain clay jar, holding an omer of manna, kept as a reminde
 forty_years,,quote,"The Israelites ate manna forty years, until they came to a land where they could settle; they ate manna until they reached the border of Canaan.",Exodus 16:35
 bread_of_life,,note,"Long after, Jesus talked about this bread:",
 bread_of_life,Jesus,quote,"I am the bread of life. | Your fathers ate the manna in the wilderness, yet they died. This is the bread that comes down from heaven, so that anyone may eat of it and not die.",John 6:48-50
-farewell,Aaron,say,"Every morning for forty years, {name}. Can you imagine? And every morning they had to trust that it would come.",
+farewell,Aaron,say,"Bread on the ground, morning after morning, {name}. Can you imagine? And each time we have to trust that it will come.",
 farewell,,narrate,Your device hums. Time to go.,
 disc_mother,Mother,say,An omer for each person. It is not a lot. But it is always enough.,
 disc_mother,,quote,You may take an omer for each person in your tent.,Exodus 16:16
@@ -65,7 +65,7 @@ game_manna_rest,,note,"It is the Sabbath. Do not go out to gather. Just wait.",
 game_manna_just,,note,"Just enough!",
 game_manna_double,,note,"Twice as much, for the Sabbath. It will keep.",
 game_manna_spoiled,,note,"Too much. What is left over will spoil by morning.",
-game_manna_hungry,,note,"Too little. Someone in your tent goes hungry.",
+game_manna_hungry,,note,That is not enough for your tent. Gather a little more tomorrow.,
 game_manna_rested,,note,"You rested, and trusted. Well done.",
 game_manna_nothing,,note,"You went out to look. There was nothing there.",
 game_manna_done,,note,"Every day, just what was needed. That is how God fed His people for forty years.",

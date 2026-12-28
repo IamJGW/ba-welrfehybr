@@ -11,7 +11,7 @@ hall_arrive,,narrate,"Egypt. A high courtyard of cool stone, columns and servant
 bow,,quote,"Now Joseph was the ruler of the land; he was the one who sold grain to all its people. So when his brothers arrived, they bowed down before him with their faces to the ground.",Genesis 42:6
 bow,,quote,"And when Joseph saw his brothers, he recognized them, but he treated them as strangers and spoke harshly to them.",Genesis 42:7
 bow,,quote,"Although Joseph recognized his brothers, they did not recognize him.",Genesis 42:8
-bow,,think,Joseph's first dream had come true: his brothers were bowing to him. But Joseph did not seem glad. He remembered the pit.,
+bow,,think,"Joseph's first dream had come true: his brothers were bowing to him. Joseph remembered his dreams, but he did not tell them who he was.",
 spies,Joseph,quote,"Joseph remembered his dreams about them and said, “You are spies! You have come to see if our land is vulnerable.”",Genesis 42:9
 spies,The brothers,quote,"Not so, my lord, | Your servants have come to buy food. We are all sons of one man. Your servants are honest men, not spies.",Genesis 42:10-11
 spies,The brothers,quote,"Your servants are twelve brothers, the sons of one man in the land of Canaan. The youngest is now with our father, and one is no more.",Genesis 42:13
@@ -40,7 +40,7 @@ return_arrive,,quote,"Now the famine was still severe in the land. So when Jacob
 simeon_gone,Jacob,quote,You have deprived me of my sons. Joseph is gone and Simeon is no more. Now you want to take Benjamin. Everything is going against me!,Genesis 42:36
 simeon_gone,Judah,quote,"The man solemnly warned us, ‘You will not see my face again unless your brother is with you.’ If you will send our brother with us, we will go down and buy food for you.",Genesis 43:3-4
 judah_pledge,Judah,quote,"Send the boy with me, and we will go at once, so that we may live and not die—neither we, nor you, nor our children. I will guarantee his safety. You may hold me personally responsible. If I do not bring him back and set him before you, then may I bear the guilt before you all my life.",Genesis 43:8-9
-judah_pledge,,think,Judah was the one who suggested selling Joseph. Now he was offering his own life for Benjamin. He had changed.,
+judah_pledge,,think,"Judah was the one who suggested selling Joseph. Now he promised to bring Benjamin home, or bear the blame all his life. He had changed.",
 jacob_agrees,,quote,"Then their father Israel said to them, “If it must be so, then do this: Put some of the best products of the land in your packs and carry them down as a gift for the man—a little balm and a little honey, spices and myrrh, pistachios and almonds.",Genesis 43:11
 jacob_agrees,Jacob,quote,"May God Almighty grant you mercy before the man, that he may release your other brother along with Benjamin. As for me, if I am bereaved, I am bereaved.",Genesis 43:14
 feast_arrive,,quote,"So the men took these gifts, along with double the amount of silver, and Benjamin as well. Then they hurried down to Egypt and stood before Joseph.",Genesis 43:15

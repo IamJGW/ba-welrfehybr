@@ -180,10 +180,10 @@ export const steps = [
     solve: trips(['dishes'], 'benjamin').concat(trips(['dishes'], 'benjamin'), trips(['dishes'], 'benjamin'), trips(['dishes'], 'benjamin'), trips(['dishes'], 'benjamin')),
     trigger: { signal: 'feast' },
     async run(g) {
-      await g.say('five_times');
-      g.award('portion');
       await g.say('benjamin_seen');
       g.award('gracious');
+      await g.say('five_times');
+      g.award('portion');
     },
   },
   {

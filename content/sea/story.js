@@ -142,7 +142,7 @@ export const steps = [
     },
   },
   {
-    id: 'cross', spawn: [24, 14],
+    id: 'cross', spawn: [23, 14],
     enter(g) { g.ground(OPEN, 0); g.sky({ night: true, stars: true }); for (const id of army) g.show(id); for (const [id, x, y] of [['general', 3, 12], ['army1', 2, 14], ['army2', 3, 16], ['army3', 2, 18]]) g.place(id, x, y, 'right'); for (const [id, x, y] of crowd) g.place(id, x, y, 'down'); },
     goal: 'Cross the sea on dry ground.', marker: null,
     trigger: { zone: [34, 12, 36, 16] },

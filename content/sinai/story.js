@@ -162,7 +162,7 @@ export const steps = [
   },
   {
     id: 'distance', spawn: [18, 14],
-    enter(g) { g.sky({}); g.place('moses', 18, 11, 'down'); },
+    enter(g) { g.sky({}); g.show('moses'); g.place('moses', 18, 11, 'down'); },
     goal: 'Talk to Moses.', marker: 'moses',
     trigger: { talk: 'moses' },
     async run(g) {

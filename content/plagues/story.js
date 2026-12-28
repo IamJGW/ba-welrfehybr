@@ -157,7 +157,7 @@ export const steps = [
     },
   },
   {
-    id: 'goshen', spawn: [24, 14],
+    id: 'goshen', spawn: [23, 14],
     enter(g) { g.place('moses', 30, 13, 'right'); g.place('aaron', 30, 15, 'left'); },
     goal: 'Talk to the mother in the Hebrew camp.', marker: 'woman',
     trigger: { talk: 'woman' },
@@ -168,7 +168,7 @@ export const steps = [
     },
   },
   {
-    id: 'warning', spawn: [24, 14],
+    id: 'warning', spawn: [23, 14],
     enter(g) { g.place('moses', 30, 13, 'right'); g.place('aaron', 30, 15, 'left'); },
     goal: 'Talk to Moses, by the river.', marker: 'moses',
     trigger: { talk: 'moses' },

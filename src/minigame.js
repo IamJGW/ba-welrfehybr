@@ -2,6 +2,7 @@
 // result card. The games live in src/games/ and only have to say how to
 // update, how to draw, and what their result is.
 
+import { phone } from './phone.js';
 import { CW, CH, FEET_Y } from './art.js';
 import { input } from './input.js';
 
@@ -83,7 +84,7 @@ function round(def, env) {
     const frame = now => {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
-      step(dt);
+      if (!phone.held) step(dt);
       if (!done) frameId = requestAnimationFrame(frame);
     };
 

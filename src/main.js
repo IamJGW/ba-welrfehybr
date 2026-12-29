@@ -10,6 +10,7 @@ import { playMiniGame } from './minigame.js';
 import { loadRewards, claimNew, dress, found, needs, unlocked, wardrobe } from './rewards.js';
 import { save } from './save.js';
 import { input } from './input.js';
+import { phone } from './phone.js';
 import { defaultLook } from './art.js';
 import './props_later.js';   // more props, added to the list in art.js
 import { ARCS } from '../content/arcs.js';
@@ -82,6 +83,11 @@ const voice = createVoice(save);
 window.__voice = voice;   // lets the robot play-tester check what was read aloud
 const ui = createUI(document.getElementById('ui'), voice);
 input.route((key, repeat) => ui.key(key, repeat));
+// While a phone is held upright the story world and the reading aloud both wait.
+phone.onChange(held => {
+  voice.hold(held);
+  if (held) { input.clear(); window.__game?.loop.sleep(); } else window.__game?.loop.wake();
+});
 
 // Stories that can be played now, and the mini-games that rewards unlock.
 // The stories, in the order they happened. Each opens when the one before it is finished.
@@ -138,6 +144,7 @@ function play(story, content, startStep, rewards) {
     }),
   });
   window.__game = game;   // handy when testing from the browser console
+  if (phone.held) { const g = game; g.events.once('poststep', () => { if (phone.held) g.loop.sleep(); }); }
   // The loading screen goes when the first frame is drawn; this is only a backstop.
   const started = game;
   setTimeout(() => { if (game === started) ui.loading(false); }, 10000);

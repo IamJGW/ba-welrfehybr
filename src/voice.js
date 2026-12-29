@@ -102,14 +102,29 @@ const forSpeech = text => text
   .replace(/\s+/g, ' ')
   .trim();
 
+// A moment of silence, to start the player from a tap.
+const SILENCE = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==';
+
 export function createVoice(save) {
   const synth = window.speechSynthesis || null;
 
   // The recordings: "speaker|words" -> sound file. Missing or unreadable means none.
   let recorded = {};
   fetch(`audio/manifest.json?t=${Date.now()}`).then(r => (r.ok ? r.json() : {})).then(m => { recorded = m.lines || {}; }).catch(() => {});
-  let playing = null;
-  const stopRecording = () => { if (playing) { playing.pause(); playing = null; } };
+  // Every recording plays through this one player. iPhones only let a player speak on its own (after a wait, not
+  // straight from a tap) once that same player has been started by a tap, so a new player per line would go silent.
+  const player = typeof Audio === 'undefined' ? null : new Audio();
+  let playing = null;       // the number of the line now playing, or null
+  let lines = 0, unlocked = false;
+  const stopRecording = () => { if (playing) { player.pause(); playing = null; } };
+  const unlock = () => {
+    if (unlocked || playing || !player) return;
+    player.onended = null;
+    player.src = SILENCE;
+    player.play().then(() => { unlocked = true; }).catch(() => {});
+  };
+  for (const type of ['click', 'touchend', 'keydown']) window.addEventListener(type, unlock, true);
+  let held = false, latest = null, waiting = null;   // see hold()
   let voices = [];          // usable English voices, best first
   let cast = new Map();     // speaker -> chosen voice
   const nudge = new Map();  // speaker -> pitch change, when a voice is shared
@@ -163,6 +178,8 @@ export function createVoice(save) {
     // "force" speaks even when reading aloud is switched off, for a "Hear it" button.
     speak(text, { who = '', interrupt = true, force = false, spoken = null } = {}) {
       if (!text || (!voice.on && !force)) return;
+      latest = [text, { who, force, spoken }];
+      if (held) { waiting = latest; return; }
       const speaker = who || 'Narrator';
       // The browser's own voice, for lines without a recording.
       const viaSynth = () => {
@@ -185,14 +202,29 @@ export function createVoice(save) {
       if (!interrupt && (playing || synth?.speaking)) return;
       synth?.cancel();
       stopRecording();
-      const audio = new Audio(`audio/${file}`);
-      playing = audio;
-      audio.addEventListener('ended', () => { if (playing === audio) playing = null; });
+      const line = ++lines;
+      playing = line;
+      player.src = `audio/${file}`;
+      player.onended = () => { if (playing === line) playing = null; };
       // If the browser will not play it (some block sound until the page is clicked), fall back.
-      audio.play().catch(() => { if (playing === audio) { playing = null; viaSynth(); } });
+      player.play().catch(() => { if (playing === line) { playing = null; viaSynth(); } });
       voice.last = { text: forSpeech(spoken ?? text), who: speaker, voice: 'recorded', file };
     },
-    hush() { synth?.cancel(); stopRecording(); },
+    hush() { waiting = null; synth?.cancel(); stopRecording(); },
+    // On: stop talking and keep the newest line. Off: say it.
+    hold(on) {
+      if (on === held) return;
+      held = on;
+      if (on) {
+        waiting = playing || synth?.speaking ? latest : null;
+        synth?.cancel();
+        stopRecording();
+      } else if (waiting) {
+        const [text, options] = waiting;
+        waiting = null;
+        voice.speak(text, options);
+      }
+    },
     // How many lines have recordings, for testing.
     get recordings() { return Object.keys(recorded).length; },
   };

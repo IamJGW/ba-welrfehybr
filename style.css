@@ -24,6 +24,9 @@ body {
   position: relative;
   width: min(100vw, 177.78vh);
   height: min(56.25vw, 100vh);
+  /* Phone browsers: the part you can really see, without the toolbars. */
+  width: min(100vw, 177.78dvh);
+  height: min(56.25vw, 100dvh);
   container-type: size;
   background: #14110f;
   overflow: hidden;
@@ -359,3 +362,42 @@ button.link { padding: 0; border: none; background: none; color: inherit; font: 
 .touch-controls.mini .on { background: rgba(200, 150, 42, 0.6); }
 /* Camel Water has its well in the bottom left corner, so the pad sits above it. */
 .touch-controls.mini-camels .touch-pad { bottom: 34%; }
+
+
+/* ------------------------------------------------------------- phones */
+
+/* "phone" is put on the page by src/phone.js: a touch screen with a short side under 600 px. */
+.turn-card {
+  position: fixed; inset: 0; z-index: 100; overflow: auto; display: flex; flex-direction: column; align-items: center; justify-content: safe center;
+  gap: 16px; padding: 24px; text-align: center; color: #fff; font-size: 20px; line-height: 1.4;
+  background: radial-gradient(ellipse at 50% 30%, #2a3b57, #101722 75%);
+}
+.turn-card[hidden] { display: none; }
+.turn-card svg { color: #ffd98a; flex: none; }
+.turn-card h2 { margin: 0; font-size: 28px; }
+.turn-card p { margin: 0; max-width: 20em; }
+.turn-card button { min-height: 44px; font-size: 18px; color: #fff; }
+.turn-card .turn-grown { font-size: 18px; opacity: 0.75; }
+.turn-card:focus { outline: none; }
+
+.phone #ui { font-size: max(2cqw, 13px); }
+.phone #ui button, .phone #ui input[type="text"], .phone #ui select { min-height: 40px; min-width: 40px; }
+.phone #ui .btn-row button, .phone #ui button.primary { min-height: 44px; }
+.phone #ui button.link { display: inline-block; min-height: 40px; padding: 0 0.8em; font-size: 14px; }
+.phone #ui .fine { font-size: 12px; opacity: 0.75; margin-top: 0.6em; }
+.phone .kicker, .phone .dlg-ref, .phone .toast-sub, .phone .badge, .phone .end-cols, .phone .end-new, .phone .end-count, .phone .left-out,
+.phone .device-top, .phone .device-progress, .phone .reward-kind, .phone .dest-meta, .phone .dest-prog, .phone .map-kicker, .phone .map-meta,
+.phone .map-hint, .phone .stat-label, .phone .truth cite, .phone .avatar-count, .phone .chip small, .phone .reward, .phone #ui .chip,
+.phone #ui .tab, .phone #ui .corner-btn, .phone #ui button.quiet { font-size: max(0.8em, 12px); }
+.phone .swatch { width: 40px; }
+/* The title screen fits without scrolling. */
+.phone .title-screen { padding: 0; }
+.phone .title-screen h1 { font-size: 2.2em; margin: 0; }
+.phone .title-screen .sub { margin: 0; }
+.phone .title-screen .btn-row { margin-top: 0.5em; }
+.phone .dialogue:not(.top) { bottom: 2%; }
+.phone #ui kbd, .phone .dlg-next { font-size: max(0.8em, 12px); }
+/* The map is a little shorter so the whole time device fits. */
+.phone .map-view { height: min(19.5em, 56cqh); }
+.phone .hint, .phone .map-place, .phone #ui .map-info button, .phone #ui .map-head button { font-size: max(0.85em, 12px); }
+.phone .device { padding-top: 0.6em; padding-bottom: 0.6em; }

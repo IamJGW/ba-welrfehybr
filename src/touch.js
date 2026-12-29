@@ -5,6 +5,7 @@
 // screen has actually been touched, and only while walking or in a mini-game
 // (talking and menus are tapped directly).
 
+import { forced } from './phone.js';
 import { input } from './input.js';
 
 // Which buttons each mini-game uses: 'pad', 'act' (Space), 'both' or 'none'.
@@ -107,7 +108,7 @@ export function createTouchControls() {
     document.documentElement.classList.add('touch');
     update();
   };
-  if (window.matchMedia?.('(pointer: coarse)').matches) enable();
+  if (forced || window.matchMedia?.('(pointer: coarse)').matches) enable();
   else window.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') enable(); }, true);
 
   return {
